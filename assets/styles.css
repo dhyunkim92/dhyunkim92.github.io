@@ -423,7 +423,7 @@ section > div {
     position: relative;
     display: flex;
     align-items: baseline;      /* 월 라벨과 내용의 글자 밑선 정렬 */
-    gap: 10px;
+    gap: 8px;
     margin-bottom: 12px;
 }
 
